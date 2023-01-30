@@ -21,5 +21,12 @@ Texte : `#363a5b`/`var(--main-text-color)`
 * Survol  
 Fond : `#484d7a`/`var(--tierciary-bckg-color)`  
 Texte : `white`/`var(--secondary-text-color)`  
+## Le bouton spéciaux
+* Normal  
+Fond : `#FDCF42`/N'importe quel couleur
+Texte : `#363a5b`/`var(--main-text-color)`  
+* Survol  
+Fond : `#484d7a`/`var(--tierciary-bckg-color)`  
+Texte : `#FDCF42`/Fond normal
 
 
