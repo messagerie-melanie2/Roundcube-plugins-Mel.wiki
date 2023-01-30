@@ -1,6 +1,16 @@
 # Les variables
 Vous trouverez la liste des variables dans les fichier [root.css](https://github.com/messagerie-melanie2/Roundcube-plugins-Mel/blob/dwp-23.2/skins/mel_elastic/styles/root.css).  
 Il n'y pas encore de variables pour le mode sombre.
+# Le mode sombre, en général
+Le mode sombre utilise ces couleurs de fonds : 
+Base : `#1F2933`  
+Fond 1 : `#323F4B`  
+Fond 2 : `#3e4c59`   
+Fond 3 : `#181C28` => Barre de navigation secondaire  
+Fond 4 : `#1f2933` => Barre de navigation principale  
+Comme couleur de texte, on utilise : 
+Texte pour fond sombre : `#96b9e7`   
+Texte pour fond "clair" : `#c7dfff`  
 # Les boutons
 ![buttons](https://user-images.githubusercontent.com/28726532/215428217-f7fa408e-f200-42fa-a9cc-9200b0c95ca9.PNG)
 
@@ -141,6 +151,17 @@ Texte: `white`
 Le texte est de couleur : `#363a5b`/`var(--main-text-color)`. "
 ## Mode sombre
 ![image](https://user-images.githubusercontent.com/28726532/215440349-a2846de4-fa84-4da3-8f48-df91d73399a2.png)
+## La colonne de gauche
+Il s'agit de la colonne qui va gérer l'affichage de la colonne centrale.  
+Fond : `#323F4B`  
+Texte: `#c7dfff`  
+## La colonne centrale
+Il s'agit de la colonne qui va gérer le contenu de la colonne de droite.  
+Fond : `#3e4c59`  
+Texte: `#c7dfff`  
+## La colonne de droite
+Fond : `#323F4B`    
+### Gestion des listes
 
 
 
