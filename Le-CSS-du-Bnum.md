@@ -33,7 +33,6 @@ Fond : `#484d7a`/`var(--tierciary-bckg-color)`
 Texte : `#FDCF42`/Fond normal
 ## Mode sombre
 ![image](https://user-images.githubusercontent.com/28726532/215434842-07b4f3d4-1a34-4991-9e62-2fdd1d54f923.png)
-### Le bouton principal
 Tout les boutons en mode sombre suivent ce modèle :   
 * Normal
 Fond : `transparent`/`var(--invisible)`   
