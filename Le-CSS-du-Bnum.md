@@ -123,5 +123,25 @@ html.dark-mode .mel-button:active {
 
 ```
 
+# Le corps
+![image](https://user-images.githubusercontent.com/28726532/215438545-4d4534c6-f712-4052-85ea-3a3bcd639467.png)
+Le fond de la page est blanche : `white`.  
+Le texte est de couleur : `#363a5b`/`var(--main-text-color)`.  
+La page est découpée en 3 colonnes : 
+## La colonne de gauche
+Il s'agit de la colonne qui va gérer l'affichage de la colonne centrale.  
+Fond : `#363a5b`  
+Texte: `white`  
+## La colonne centrale
+Il s'agit de la colonne qui va gérer le contenu de la colonne de droite.  
+Fond : `#484d7a`  
+Texte: `white`  
+## La colonne de droite
+"Le fond de la page est blanche : `white`.  
+Le texte est de couleur : `#363a5b`/`var(--main-text-color)`. "
+## Mode sombre
+![image](https://user-images.githubusercontent.com/28726532/215440349-a2846de4-fa84-4da3-8f48-df91d73399a2.png)
+
+
 
 
