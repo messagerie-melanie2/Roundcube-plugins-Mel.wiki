@@ -14,3 +14,12 @@ Texte : `white`/`var(--secondary-text-color)`
 * Survol  
 Fond : `#484d7a`/`var(--tierciary-bckg-color)`  
 Texte : `white`/`var(--secondary-text-color)`  
+## Le bouton secondaire
+* Normal  
+Fond : `transparent`/`var(--invisible)`  
+Texte : `#363a5b`/`var(--main-text-color)`  
+* Survol  
+Fond : `#484d7a`/`var(--tierciary-bckg-color)`  
+Texte : `white`/`var(--secondary-text-color)`  
+
+
