@@ -179,6 +179,7 @@ border-radius-top de `5px`, fond de couleur `#F0F0F0` et pas de fond de survol p
 Pour les inactifs, survol de couleur `#F0F0F0` et fond de couleur `#DBDBDB`.  
 Dans les 2 cas, le texte possède la couleur du texte, soit `#3A3E5E`.  
 ## CSS
+Le css se trouve ici pour les [principaux](https://github.com/messagerie-melanie2/Roundcube-plugins-Mel/blob/6e781b49766b111c432b4d5382957b3707f5b8df/skins/mel_elastic/styles/less/style.less#L2880) et ici pour les [secondaires](https://github.com/messagerie-melanie2/Roundcube-plugins-Mel/blob/6e781b49766b111c432b4d5382957b3707f5b8df/plugins/mel_portal/skins/elastic/mel-portal.css#L46).
 ```
 /*principaux*/
 .mel-tabheader {
