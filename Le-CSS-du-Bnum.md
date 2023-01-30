@@ -8,10 +8,9 @@ Le Bnum alterne entre 3 boutons :
 * Le secondaire (Le second bouton, fond blanc bord bleu).
 * Les boutons spéciaux (Le troisième bouton, fond jaune).
 ## Le bouton principal
-Normal 
-Fond : `#363a5b`/`var(--main-bckg-color)`
-Texte : `white`/`var(--secondary-text-color)`
-
-Survol
-Fond : `#484d7a`/`var(--tierciary-bckg-color)`
-Texte : `white`/`var(--secondary-text-color)`
+* Normal  
+Fond : `#363a5b`/`var(--main-bckg-color)`  
+Texte : `white`/`var(--secondary-text-color)`  
+* Survol  
+Fond : `#484d7a`/`var(--tierciary-bckg-color)`  
+Texte : `white`/`var(--secondary-text-color)`  
