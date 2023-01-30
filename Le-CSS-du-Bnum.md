@@ -179,6 +179,17 @@ border-radius-top de `5px`, fond de couleur `#F0F0F0` et pas de fond de survol p
 Pour les inactifs, survol de couleur `#F0F0F0` et fond de couleur `#DBDBDB`.  
 Dans les 2 cas, le texte possède la couleur du texte, soit `#3A3E5E`.  
 ## Mode Sombre
+### Principaux
+![image](https://user-images.githubusercontent.com/28726532/215506782-8d1e3af6-554c-4075-ab64-8054e35eb483.png)  
+Le style change du mode clair pour être plus visible.  
+Il y a une bordure en bas et à gauche de couleur `E1C58F`, texte de même couleur et fond transparent.  
+Au survol et actif, la couleur de fond devient `E1C58F` et celle du texte `#2E2E2E`.
+### Secondaires
+![image](https://user-images.githubusercontent.com/28726532/215509198-07d57f74-762e-413b-a8a3-376dc2f83fa0.png)  
+border-radius-top de `5px`, fond de couleur `#323F4B` et pas de fond de survol pour les actifs.  
+Pour les inactifs, survol de couleur `#323F4B` et fond de couleur `#3e4c59`.  
+Dans les 2 cas, le texte possède la couleur du texte, soit `#c7dfff`.  
+
 ## CSS
 Le css se trouve ici pour les [principaux](https://github.com/messagerie-melanie2/Roundcube-plugins-Mel/blob/6e781b49766b111c432b4d5382957b3707f5b8df/skins/mel_elastic/styles/less/style.less#L2880) et ici pour les [secondaires](https://github.com/messagerie-melanie2/Roundcube-plugins-Mel/blob/6e781b49766b111c432b4d5382957b3707f5b8df/plugins/mel_portal/skins/elastic/mel-portal.css#L46).
 ```
@@ -241,6 +252,7 @@ Le css se trouve ici pour les [principaux](https://github.com/messagerie-melanie
 }
 ```
 ### Mode sombre
+
 # Navigation principale
 # Formulaires
 
