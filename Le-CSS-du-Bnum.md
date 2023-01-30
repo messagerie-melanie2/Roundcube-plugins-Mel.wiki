@@ -151,18 +151,22 @@ Texte: `white`
 Le texte est de couleur : `#363a5b`/`var(--main-text-color)`. "
 ## Mode sombre
 ![image](https://user-images.githubusercontent.com/28726532/215440349-a2846de4-fa84-4da3-8f48-df91d73399a2.png)
-## La colonne de gauche
+### La colonne de gauche
 Il s'agit de la colonne qui va gérer l'affichage de la colonne centrale.  
 Fond : `#323F4B`  
 Texte: `#c7dfff`  
-## La colonne centrale
+### La colonne centrale
 Il s'agit de la colonne qui va gérer le contenu de la colonne de droite.  
 Fond : `#3e4c59`  
 Texte: `#c7dfff`  
-## La colonne de droite
+### La colonne de droite
 Fond : `#323F4B`    
-### Gestion des listes
-
+## Gestion des listes
+Au survol, un item de la liste prend la couleur de l'autre colonne et vice-versa.
+## Panneaux
+![image](https://user-images.githubusercontent.com/28726532/215490209-05f27081-59a4-49a1-aab7-59f347b4b6ab.png)
+![image](https://user-images.githubusercontent.com/28726532/215490505-3359f698-556a-45d5-b4e4-954bd62b7ed8.png)
+Pour ce genre de panneaux/de cadres, il faut utiliser la couler de fond `#F0F0F0` en mode clair et `#323F4B` en mode sombre.  
 
 
 
