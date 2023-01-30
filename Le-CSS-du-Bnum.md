@@ -47,7 +47,82 @@ Bordure : `#E1C58F`
 Fond : `#E1C58F`  
 Texte : `black`  
 Bordure : `#2E2E2E` 
-  
+## CSS
+Vous pouvez trouver le css dans le fichier [style.less](https://github.com/messagerie-melanie2/Roundcube-plugins-Mel/blob/6e781b49766b111c432b4d5382957b3707f5b8df/skins/mel_elastic/styles/less/style.less#L2326).  
+
+```
+.mel-button { /*principal*/
+  transition: all 0.1s ease-in;
+  color: var(--secondary-text-color);
+  background-color: var(--main-bckg-color);
+  border-color: var(--mel-button-border-color);
+  display: inline-block;
+  width: -moz-fit-content;
+  width: fit-content;
+  border-radius: 50px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.mel-button.secondary{ /*secondaire*/
+    1. background-color: var(--invisible);
+    2. color: unset;
+    3. border-style: solid;
+    4. border-width: thin;
+    5. border-color: var(--mel-button-border-color);
+}
+
+
+.mel-button:hover,
+.mel-button.secondary:hover{
+  background-color: var(--tierciary-bckg-color);
+  border-color: var(--mel-button-border-color-alt);
+}
+
+.my_favorites{ /*Spécial*/
+    border-radius: 50px;
+    background-color: #FDCF42;
+    color:#363A5B;
+    padding: 5px 10px;
+    cursor: pointer;
+    border: solid;
+    border-color: #FDCF42;
+    border-width: thin;
+    transition: all 0.1s ease-in;
+}
+
+.my_favorites:hover
+{
+      background-color: #484D7A;
+      border-color: #484D7A;
+      color: #FDCF42;  
+}
+
+```
+### Mode sombre
+```
+html.dark-mode .my_favorites,
+html.dark-mode .mel-button {
+	background-color: transparent;
+	color: #E1C58F;
+	border-color: #E1C58F;
+        border-width: thin;
+}
+
+html.dark-mode .my_favorites:hover
+html.dark-mode .mel-button:hover {
+	background-color: #2E2E2E!important;
+        color: #E1C58F!important;
+}
+
+html.dark-mode .my_favorites:active
+html.dark-mode .mel-button:active {
+	background-color: #E1C58F!important;
+        color:black!important;
+        border-color: #2E2E2E!important;
+}
+
+```
 
 
 
