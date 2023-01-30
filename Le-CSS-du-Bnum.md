@@ -165,8 +165,80 @@ Fond : `#323F4B`
 Au survol, un item de la liste prend la couleur de l'autre colonne et vice-versa.
 ## Panneaux
 ![image](https://user-images.githubusercontent.com/28726532/215490209-05f27081-59a4-49a1-aab7-59f347b4b6ab.png)
-![image](https://user-images.githubusercontent.com/28726532/215490505-3359f698-556a-45d5-b4e4-954bd62b7ed8.png)
+![image](https://user-images.githubusercontent.com/28726532/215490505-3359f698-556a-45d5-b4e4-954bd62b7ed8.png)  
 Pour ce genre de panneaux/de cadres, il faut utiliser la couler de fond `#F0F0F0` en mode clair et `#323F4B` en mode sombre.  
+# Les onglets
+Il existe 2 types d'onglets : 
+## Principaux
+![image](https://user-images.githubusercontent.com/28726532/215490826-617bacb1-4f25-4e3a-bc3e-4521674915f5.png)
+Les onglets ont la couleur de l’arrière plan, l’actif et le survolé est souligné avec une couleur de texte `#5069bc`.  
+Les onglets principaux ont les classes « mel-tab » et « mel-tabheader ».
+## "Cadres"
+![image](https://user-images.githubusercontent.com/28726532/215490955-4f24c993-96ab-4b5f-a25b-622b5829cffd.png)   
+border-radius-top de `5px`, fond de couleur `#F0F0F0` et pas de fond de survol pour les actifs.  
+Pour les inactifs, survol de couleur `#F0F0F0` et fond de couleur `#DBDBDB`.  
+Dans les 2 cas, le texte possède la couleur du texte, soit `#3A3E5E`.  
+## CSS
+```
+/*principaux*/
+.mel-tabheader {
+  font-size: larger;
+  white-space: nowrap;
+  border-color: transparent!important;
+  border-right-style: solid!important;
+  border-width: 1px!important;
+  border-right-color: var(--tab-header-right-border-color) !important;
+  border-radius: 0px!important;
+}
+.mel-tabheader.last {
+  border: none!important;
+}
+.mel-tab {
+  cursor: pointer;
+  padding: 0 15px;
+  display: inline-block;
+}
+.mel-tab:hover {
+  color: var(--mel-tab-text-color) !important;
+  text-decoration: underline;
+}
+.mel-tab.active {
+  color: #5069bc !important;
+  text-decoration: underline;
+  cursor: initial;
+}
+
+/*Autres*/
+.tablinks
+{
+  /* font-size: 18px; */
+  background-color:#DBDBDB;
+  color:#3A3E5E;
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+  border:0px;
+  /* width: 50%; */
+}
+
+.tablinks:hover
+{
+  background-color:#F0F0F0;
+  color:#3A3E5E;
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+  border:0px;
+}
+
+.tablinks.selected
+{
+  background-color:#F0F0F0;
+  color:#3A3E5E;
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+  border:0px;
+}
+```
+
 
 
 
