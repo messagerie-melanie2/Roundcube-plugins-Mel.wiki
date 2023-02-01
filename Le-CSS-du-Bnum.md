@@ -416,7 +416,6 @@ html.dark-mode #layout-menu span > a:focus > span.inner
 # Formulaires
 ## "Inputs" classiques, "textareas" & "selects"
 Il existe 2 types de champs :  
-### Principaux
 Ceux qu'on trouve quasiment partout et sur fond blanc uniquement.  
 ![image](https://user-images.githubusercontent.com/28726532/216016580-6a63fd86-6921-4c05-810c-a4c87e7378e8.png)  
 ![image](https://user-images.githubusercontent.com/28726532/216017004-3c99fe3a-cb6d-4b72-96d5-82afef25cb0b.png)  
@@ -432,7 +431,7 @@ Au focus :
 Couleur de la bordure : `#484D7A`  
 Ombre (box-shadow) : `0 0 0 0.2rem #c8cdfc59`  
 
-#### Mode Sombre
+### Mode Sombre
 ![image](https://user-images.githubusercontent.com/28726532/216018404-3b27b68e-76f3-4741-9b30-06baf90b2ab1.png)  
 ![image](https://user-images.githubusercontent.com/28726532/216018444-cc8d1ee0-61d9-4ba2-a509-93dbfed37beb.png)  
 Normal :  
@@ -445,7 +444,7 @@ Au focus :
 Texte : `#e2e7e9`  
 Ombre (box-shadow) : `0 0 0 0.2rem #c8cdfc59`  
 
-#### CSS
+### CSS
 C'est [ici](https://github.com/messagerie-melanie2/Roundcube-plugins-Mel/blob/dwp-23.2/skins/mel_elastic/styles/forms.css#L102).
 ```
 textarea.input-mel,
@@ -466,7 +465,7 @@ input.input-mel:focus {
 
 ```
 
-##### Mode Sombre
+#### Mode Sombre
 C'est [ici](https://github.com/messagerie-melanie2/Roundcube-plugins-Mel/blob/dwp-23.2/skins/mel_elastic/styles/style.dark.css#L939).
 ```
 html.dark-mode textarea.input-mel
@@ -479,6 +478,6 @@ html.dark-mode input.input-mel,
 }
 ```
 
-### Secondaires
+
 
 
