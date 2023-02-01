@@ -258,15 +258,13 @@ Le css se trouve ici pour les [principaux](https://github.com/messagerie-melanie
 La navigation principale est un menu à position fixe à gauche de `60px` au "repos" dont la hauteur fais l'écran.  
 Pour les écrans plus petit, les boutons vont dans "plus d'application" pour ne pas avoir à scroller :  
 ![image](https://user-images.githubusercontent.com/28726532/215989747-cd104467-cee3-4f9a-bcc0-3e21a058cf93.png)  
-## Fonctionnement
-Au survol, la barre change de forme, elle s’agrandit et affiche le nom des applications.
-Au focus, seul l'application "focus" est déployé :  
-![image](https://user-images.githubusercontent.com/28726532/215990541-582de38a-6814-4689-8ee5-a65310bd8f7a.png)  
-
 Position : `absolute`/`top:0`,`left:0`  
 Texte : `white`  
 Fond : `#2C3054`  
-
+## Fonctionnement
+Au survol, la barre change de forme, elle s’agrandit et affiche le nom des applications.  
+Au focus, seul l'application "focus" est déployé :    
+![image](https://user-images.githubusercontent.com/28726532/215990541-582de38a-6814-4689-8ee5-a65310bd8f7a.png)    
 
 # Formulaires
 
