@@ -184,7 +184,7 @@ Dans les 2 cas, le texte possède la couleur du texte, soit `#3A3E5E`.
 Le style change du mode clair pour être plus visible.  
 Il y a une bordure en bas et à gauche de couleur `E1C58F`, texte de même couleur et fond transparent.  
 Au survol et actif, la couleur de fond devient `E1C58F` et celle du texte `#2E2E2E`.
-### Secondaires
+### "Cadre"
 ![image](https://user-images.githubusercontent.com/28726532/215509198-07d57f74-762e-413b-a8a3-376dc2f83fa0.png)  
 border-radius-top de `5px`, fond de couleur `#323F4B` et pas de fond de survol pour les actifs.  
 Pour les inactifs, survol de couleur `#323F4B` et fond de couleur `#3e4c59`.  
@@ -254,6 +254,20 @@ Le css se trouve ici pour les [principaux](https://github.com/messagerie-melanie
 ### Mode sombre
 
 # Navigation principale
+![image](https://user-images.githubusercontent.com/28726532/215989077-7b3dba14-f6ee-4109-afd3-b05625aee51c.png)  
+La navigation principale est un menu à position fixe à gauche de `60px` au "repos" dont la hauteur fais l'écran.  
+Pour les écrans plus petit, les boutons vont dans "plus d'application" pour ne pas avoir à scroller :  
+![image](https://user-images.githubusercontent.com/28726532/215989747-cd104467-cee3-4f9a-bcc0-3e21a058cf93.png)  
+## Fonctionnement
+Au survol, la barre change de forme, elle s’agrandit et affiche le nom des applications.
+Au focus, seul l'application "focus" est déployé :  
+![image](https://user-images.githubusercontent.com/28726532/215990541-582de38a-6814-4689-8ee5-a65310bd8f7a.png)  
+
+Position : `absolute`/`top:0`,`left:0`  
+Texte : `white`  
+Fond : `#2C3054`  
+
+
 # Formulaires
 
 
