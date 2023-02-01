@@ -312,6 +312,107 @@ Au survol, la barre change de forme, elle s’agrandit et affiche le nom des app
 Au focus, seul l'application "focus" est déployé :    
 ![image](https://user-images.githubusercontent.com/28726532/215990541-582de38a-6814-4689-8ee5-a65310bd8f7a.png)    
 
+## Mode Sombre
+![image](https://user-images.githubusercontent.com/28726532/216014103-0ee47b82-b079-419e-a301-67d6e4c9121c.png)  
+En mode sombre, la couleur change et une bordure droite est ajoutée. Le fonctionnement reste identique.  
+Texte : `white`  
+Fond : `#1f2933`  
+Fond Survol : `#323F4B`  
+Fond Actif : `#323F4B`  
+Bordure de droite : `1px solid #4d6066`
+
+## CSS
+Vous pouvez trouver les css du mode clair [ici](https://github.com/messagerie-melanie2/Roundcube-plugins-Mel/blob/dwp-23.2/skins/mel_elastic/styles/taskbar.css), ou, voici un aperçut ci-dessous.  
+```
+#layout-menu {
+    background-color:#2C3054;
+    position: fixed;
+    height: 100%;
+    z-index: 999;
+}
+
+#taskmenu{
+    display: flex;
+    flex-direction: column;
+    max-height: 100%;
+}
+
+#taskmenu a.selected, #taskmenu a:hover, #taskmenu a.selected:hover, #taskmenu .action-buttons a:hover,
+#otherapps a.selected, #otherapps a:hover, #otherapps a.selected:hover, #otherapps .action-buttons a:hover,
+#otherapps a:hover span
+{
+    background-color: #484D7A;     
+}
+```
+
+### Mode sombre 
+C'est [ici](https://github.com/messagerie-melanie2/Roundcube-plugins-Mel/blob/dwp-23.2/skins/mel_elastic/styles/style.dark.css#L22), ou, voici un aperçut ci-dessous.
+```
+/******** Navigation principale ********/
+
+html.dark-mode nav.otherapps,
+html.dark-mode #layout-menu {
+    background-color:#1f2933;
+    color:#c7dfff;
+}
+
+html.dark-mode #frame-mel-history
+{
+    background-color:#1f2933;
+}
+
+html.dark-mode nav.otherapps
+{
+    border-right: 1px solid rgb(77, 96, 102);
+}
+
+html.dark-mode #otherapps a
+{
+    background-color:#1f2933!important;
+    color:#c7dfff!important;
+}
+
+html.dark-mode #otherapps a:focus
+{
+    background-color: #181C28!important;
+}
+
+html.dark-mode #otherapps a:hover,
+html.dark-mode #otherapps a.selected,
+html.dark-mode #taskmenu a.selected, 
+html.dark-mode #taskmenu a:hover, 
+html.dark-mode #taskmenu a.selected:hover, 
+html.dark-mode #taskmenu .action-buttons a:hover, 
+html.dark-mode #otherapps a.selected, #otherapps a:hover, 
+html.dark-mode #otherapps a.selected:hover, 
+html.dark-mode #otherapps .action-buttons a:hover, 
+html.dark-mode #otherapps a:hover span,
+html.dark-mode #layout-menu:hover a:hover > span.inner, 
+html.dark-mode #layout-menu.force-open a.force-hover > span.inner,
+html.dark-mode #layout-menu:hover a.selected > span.inner, 
+html.dark-mode #layout-menu.force-open a.selected > span.inner,
+html.dark-mode #taskmenu a:focus,
+html.dark-mode #layout-menu a:focus > span.inner, 
+html.dark-mode #layout-menu span > a:focus > span.inner,
+html.dark-mode .barup > .wrapper > .user
+{
+    background-color: #323F4B !important;
+    color:#c7dfff;
+}
+
+html.touch.dark-mode #layout-menu a > span.inner, 
+html.touch.dark-mode #layout-menu span > a > span.inner, 
+html.dark-mode #layout-menu:hover a > span.inner, 
+html.dark-mode #layout-menu:hover span > a > span.inner, 
+html.dark-mode #layout-menu.force-open a > span.inner, #layout-menu.force-open span > a > span.inner, 
+html.dark-mode #layout-menu a:focus > span.inner, 
+html.dark-mode #layout-menu span > a:focus > span.inner
+{
+    border-color:#4e5051; 
+}
+
+```
+
 # Formulaires
 
 
