@@ -186,9 +186,9 @@ Il y a une bordure en bas et à gauche de couleur `E1C58F`, texte de même coule
 Au survol et actif, la couleur de fond devient `E1C58F` et celle du texte `#2E2E2E`.
 ### "Cadre"
 ![image](https://user-images.githubusercontent.com/28726532/215509198-07d57f74-762e-413b-a8a3-376dc2f83fa0.png)  
-border-radius-top de `5px`, fond de couleur `#323F4B` et pas de fond de survol pour les actifs.  
-Pour les inactifs, survol de couleur `#323F4B` et fond de couleur `#3e4c59`.  
-Dans les 2 cas, le texte possède la couleur du texte, soit `#c7dfff`.  
+border-radius-top de `5px`, fond de couleur `#323F4B` et pas de fond de survol pour les actifs. Texte de couleur `#c7dfff`.   
+Pour les inactifs, survol de couleur `#2E2E2E` et texte de couleur `#E1C58F`.    
+Pour les inactifs, sans changements, fond de couleur `#3e4c59` et texte de couleur `#c7dfff`. 
 
 ## CSS
 Le css se trouve ici pour les [principaux](https://github.com/messagerie-melanie2/Roundcube-plugins-Mel/blob/6e781b49766b111c432b4d5382957b3707f5b8df/skins/mel_elastic/styles/less/style.less#L2880) et ici pour les [secondaires](https://github.com/messagerie-melanie2/Roundcube-plugins-Mel/blob/6e781b49766b111c432b4d5382957b3707f5b8df/plugins/mel_portal/skins/elastic/mel-portal.css#L46).
@@ -252,7 +252,51 @@ Le css se trouve ici pour les [principaux](https://github.com/messagerie-melanie
 }
 ```
 ### Mode sombre
+```
+/* Principaux */
+html.dark-mode .mel-responsive-tabheader.mel-responsive-tab,
+html.dark-mode .mel-tab.mel-tabheader{
+    color:#E1C58F!important;
+	border-color: #E1C58F!important;
+    border-left: solid thin!important;
+    border-bottom: solid thin!important;
+    border-top: none!important;
+    border-right: none!important;
+    border-top-left-radius: 0!important;
+    text-decoration: none!important;
+}
 
+html.dark-mode .mel-responsive-tabheader.mel-responsive-tab:hover,
+html.dark-mode .mel-tab.mel-tabheader:hover
+{
+    background-color: #2E2E2E!important;
+}
+
+html.dark-mode .mel-responsive-tabheader.mel-responsive-tab.selected,
+html.dark-mode .mel-tab.mel-tabheader.active
+{
+    background-color: #E1C58F!important;
+    color:#2E2E2E!important;
+	border-color: #2E2E2E!important;
+}
+
+/* Autres */
+html.dark-mode .tablinks{
+    background-color: #3e4c59;
+    color:#c7dfff;
+}
+
+html.dark-mode .tablinks:hover{
+    background-color: #2E2E2E;
+    color: #E1C58F;
+}
+
+html.dark-mode .tablinks.selected
+{
+    background-color: #323F4B;
+}
+
+```
 # Navigation principale
 ![image](https://user-images.githubusercontent.com/28726532/215989077-7b3dba14-f6ee-4109-afd3-b05625aee51c.png)  
 La navigation principale est un menu à position fixe à gauche de `60px` au "repos" dont la hauteur fais l'écran.  
@@ -261,6 +305,8 @@ Pour les écrans plus petit, les boutons vont dans "plus d'application" pour ne 
 Position : `absolute`/`top:0`,`left:0`  
 Texte : `white`  
 Fond : `#2C3054`  
+Fond Survol : `#484D7A`  
+Fond Actif : `#484D7A`   
 ## Fonctionnement
 Au survol, la barre change de forme, elle s’agrandit et affiche le nom des applications.  
 Au focus, seul l'application "focus" est déployé :    
