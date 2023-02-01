@@ -478,6 +478,88 @@ html.dark-mode input.input-mel,
 }
 ```
 
+## Champs recherche
+![image](https://user-images.githubusercontent.com/28726532/216021417-03cf552f-9309-4232-97d2-0a8eeb94b6d2.png)  
+Il s'agit d'un "input-group" qui contient l'input et un symbole en forme de loupe.
+```
+<div class="input-group">
+  <label class="sr-only" for="barup-search-input">Rechercher</label>
+  <input id="barup-search-input" value="" type="text" onmousedown="" onclick="rcmail.command('mel.search.global.show', this)" title="Recherche globale : recherche dans les contacts, les mails ansi que l'agenda." onchange="rcmail.command('mel.search.global', this)" placeholder="Recherche globale..." class="form-control mel-focus">
+  <div class="input-group-append">
+    <span class="icofont-search input-group-text"></span>
+  </div>
+</div>
+```
 
+Normal :  
+Fond : `white`  
+Bordure : `solid thin #424665`  
+Arrondie de la bordure : `60px`  
+Pas de bordure à droite.  
 
+Focus :  
+Ombre : `0 0 0 0.2rem #484d7a69`  
 
+### Mode Sombre
+![image](https://user-images.githubusercontent.com/28726532/216022785-e9ed7bcc-41cb-454d-8a86-200de6091314.png)  
+Normal :  
+Fond : `transparent`  
+Bordure : `solid thin #E1C58F`  
+Arrondie de la bordure : `60px`  
+Pas de bordure arrondie à droite.
+
+Focus :  
+Ombre : `0 0 0 0.2rem #e1c58f69`  
+
+Pour l'icône : 
+Fond : `transparent`  
+Bordure : `solid thin #E1C58F`  
+Arrondie de la bordure : `60px`  
+Pas de bordure arrondie à gauche.
+
+### CSS
+```
+.search > .input-group >.form-control
+{
+    border-right: none;
+    border-color:#424665;
+    border-bottom-left-radius: 15px;
+    border-top-left-radius: 15px;
+}
+
+.search > .input-group > .input-group-append > .input-group-text
+{
+    background-color: white;
+    border-bottom-right-radius: 15px;
+    border-top-right-radius: 15px;
+    border-color:#424665;
+}
+
+.mel-focus:focus {
+    box-shadow: 0 0 0 0.2rem #484D7A69;
+}
+```
+#### Mode Sombre
+```
+html.dark-mode #eventedit .edit-alarm-value, 
+html.dark-mode #eventedit .edit-alarm-offset, 
+html.dark-mode #eventedit .edit-alarm-related,
+html.dark-mode .input-group-append > button.input-group-text.mel-text,
+html.dark-mode #wspf.form-control.input-mel,
+html.dark-mode .search > .input-group > .form-control,
+html.dark-mode .search > .input-group > .input-group-append > .input-group-text,
+html.dark-mode .mel-input-container.form-control.input-mel,
+html.dark-mode body.task-calendar select.mel-input.calendar,
+html.dark-mode #wsp-search-input,
+html.dark-mode .mel-search-group > .input-group-append > .input-group-text,
+html.dark-mode .searchbar.menu
+{
+	background-color: transparent;
+        color:#E1C58F;
+	border-color: #E1C58F;
+}
+
+html.dark-mode .btn-secondary:focus, html.dark-mode .tiny-rocket-chat:focus, html.dark-mode .mel-focus:focus, html.dark-mode .mel-focus.focused, html.dark-mode .input-child-mel-focus input:focus, html.dark-mode .a-child-mel-focus a:focus, html.dark-mode .mel-button:focus {
+    box-shadow: 0 0 0 .2rem #E1C58F69;
+}
+```
