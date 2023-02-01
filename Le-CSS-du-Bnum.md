@@ -414,6 +414,26 @@ html.dark-mode #layout-menu span > a:focus > span.inner
 ```
 
 # Formulaires
+## "Inputs" classiques & "textareas"
+Il existe 2 types de champs :  
+### Principaux
+Ceux qu'on trouve quasiment partout et sur fond blanc uniquement.  
+![image](https://user-images.githubusercontent.com/28726532/216016580-6a63fd86-6921-4c05-810c-a4c87e7378e8.png)  
+![image](https://user-images.githubusercontent.com/28726532/216017004-3c99fe3a-cb6d-4b72-96d5-82afef25cb0b.png)  
+Ces champs ont des bordures arrondies, une couleur de fond `#F0F0F0`, une bordure fine de couleur `#F0F0F0`.
+Au focus, la bordure prend une couleur `#484D7A` et une ombre est ajouté au champ : `0 0 0 0.2rem #c8cdfc59`
 
+Normal :  
+Fond : `#F0F0F0` 
+Bordure : `solid thin #F0F0F0`  
+Bordure arrondie : `60px`  
+
+Au focus :   
+Couleur de la bordure : `#484D7A`  
+Ombre (box-shadow) : `0 0 0 0.2rem #c8cdfc59`  
+
+#### Mode Sombre
+
+### Secondaires
 
 
