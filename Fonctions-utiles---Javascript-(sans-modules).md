@@ -58,7 +58,7 @@ Ces fonctions nécessitent de passer par `mel_metapage.Functions`
 * `frame_back(wait = true, default_frame = null)` revient à la frame d'avant (asynchrone)
 * `title(url)` change l'url du navigateur
 * `updateRichText(html)` nettoie le html d'un texte
-* `get(url, datas = {}, success = (datas) => {}, failed = (xhr, ajaxOptions, thrownError) => {console.error(xhr, ajaxOptions, thrownError)})` effectue un appel ajax "get"
+* `get(url, datas = {}, success = (datas) => {}, failed = (xhr, ajaxOptions, thrownError) => {console.error(xhr, ajaxOptions, thrownError)})` effectue un appel ajax "get" (asynchrone)
    
 Exemple : 
 ```
@@ -71,6 +71,7 @@ mel_metapage.Functions.get(
  (...args) => {//error
    console.error(...args);
  }
+);
 ```
 
 
