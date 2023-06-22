@@ -17,4 +17,16 @@ si `generate` vaut `true`, on le récupèrera sous forme jquery, sinon, sous for
 
 ## css
 `window.MEL_ELASTIC_UI.css_rules` donne accès à une classe qui permet d'ajouter ou non du css dans le bnum.
-* `window.MEL_ELASTIC_UI.css_rules.add(key, rule)`
+* `window.MEL_ELASTIC_UI.css_rules.add(key, rule)` avec `key` un string qui permet de récupérer la règle plus tard si on en a besoin pour la supprimer par exemple, et `rule` qui est la règle à ajouter.  
+Cette fonction ajoute dynamiquement un style css.
+  
+Exemple : 
+```
+window.MEL_ELASTIC_UI.css_rules.add('paragraphe_rouge', 'p{color:red;}');
+```
+* `window.MEL_ELASTIC_UI.css_rules.addAdvanced(key, selector, ...rules)` avec `key` un string qui permet de récupérer la règle plus tard, `selector` qui est le sélecteur (ex : `.maclass.success span:before`) et `rules` qui est une liste de règle.  
+  
+Exemple : 
+```
+window.MEL_ELASTIC_UI.css_rules.addAdvanced('paragraphe_rouge_back_bleu', 'p', 'color:red', 'background-color:blue');
+```
