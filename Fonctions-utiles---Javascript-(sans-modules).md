@@ -30,3 +30,9 @@ Exemple :
 ```
 window.MEL_ELASTIC_UI.css_rules.addAdvanced('paragraphe_rouge_back_bleu', 'p', 'color:red', 'background-color:blue');
 ```
+* `window.MEL_ELASTIC_UI.css_rules.remove(key)` supprime une règle
+* `window.MEL_ELASTIC_UI.css_rules.removeRules(...keys)` supprime plusieurs règles
+* `window.MEL_ELASTIC_UI.css_rules.ruleExist(keys)` vérifie si une règle existe
+* `window.MEL_ELASTIC_UI.css_rules.getStyleSheet()` récupère la feuille de style "dynamique"
+* `window.MEL_ELASTIC_UI.css_rules.reset()` remet à zéro la feuille de style "dynamique"
+
