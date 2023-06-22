@@ -74,11 +74,43 @@ mel_metapage.Functions.get(
 );
 ```
 * `ajax`
+```
+mel_metapage.Functions.ajax(
+ mel_metapage.Functions.url('calendar', 'load_events'),
+ {src:'default'},
+ (datas) => { //success
+   calendar.show(JSON.parse(datas));
+ },
+ (...args) => {//error
+   console.error(...args);
+ },
+ 'PUT' //ou POST, GET ou peu importe
+);
+```
 * `post`
+```
+mel_metapage.Functions.post(
+ mel_metapage.Functions.url('calendar', 'load_events'),
+ {src:'default'},
+ (datas) => { //success
+   calendar.show(JSON.parse(datas));
+ },
+ (...args) => {//error
+   console.error(...args);
+ }
+);
+```
 ### Le stockage
+Toutes les fonctions nécessitent de passer par `mel_metapage.Storage`
+* `get(key, _default = null)` récupère une donnée du stockage local
+* `set(key, item)` met une donnée dans le stockage local
+* `remove(key)` supprime une donnée dans le stockage local
+   
+On peut ajouter un écouteur sur `rcmail` avec la clé `storage.change` pour faire des actions en fonctions des données du stockage.
+
 ### Les autres fonctions
-
+(en cours...)
 # Les fonctions de roundcube
-
+(en cours...)
 
 
