@@ -110,7 +110,10 @@ On peut ajouter un écouteur sur `rcmail` avec la clé `storage.change` pour fai
 
 ### Les autres fonctions
 (en cours...)
+# Les commandes Bnum
+(en cours...)
 # Les fonctions de roundcube
 (en cours...)
-
+# Les commandes Roundcube
+(en cours...)
 
