@@ -36,3 +36,43 @@ window.MEL_ELASTIC_UI.css_rules.addAdvanced('paragraphe_rouge_back_bleu', 'p', '
 * `window.MEL_ELASTIC_UI.css_rules.getStyleSheet()` récupère la feuille de style "dynamique"
 * `window.MEL_ELASTIC_UI.css_rules.reset()` remet à zéro la feuille de style "dynamique"
 
+# `mel_metapage_utils`
+`mel_metapage_utils` est un fichiers js qui contient de nombreuses constantes et de nombreuses fonctions utiles.
+## Les fonctions
+### Les fonctions accessible sans passer par l'objet `mel_metapage`
+* `delay(ms)` => Met en pause la fonction pendant x millisecondes, est asynchrone
+* `isAsync(function)`=> Vérifie si une fonction est asynchrone ou non
+* `wait(callback, waitTime = 500)` attend qu'une valeur soit fausse, `waitTime` en ms.
+* `ping(url, useSSl = true)` vérifie qu'une url distante est accessible
+* `mceToRcId(txt)` convertit un texte non lisible par une bdd en texte lisible par un bdd
+* `decode_imap_utf7`
+* `melSetCookie`
+* `getCookie`
+* `removeCookie`
+### Les fonctions importantes
+Ces fonctions nécessitent de passer par `mel_metapage.Functions`
+* `copy(text)` copie un texte dans le presse papier
+* `url(task, action = '', params = null)` récupère une url du bnum
+* `change_frame(frame, changepage = true, waiting = false, args = null, actions = [])` change de frame (asynchrone)
+* `change_page(task, action = null, params = {}, update = true, force = false)` change de frame, permet de forcer le changement de source de l'iframe (asynchrone)
+* `frame_back(wait = true, default_frame = null)` revient à la frame d'avant (asynchrone)
+* `title(url)` change l'url du navigateur
+* `updateRichText(html)` nettoie le html d'un texte
+* `get(url, datas = {}, success = (datas) => {}, failed = (xhr, ajaxOptions, thrownError) => {console.error(xhr, ajaxOptions, thrownError)})` effectue un appel ajax "get"
+   
+Exemple : 
+```
+mel_metapage.Functions.get(
+ mel_metapage.Functions.url('calendar', 'load_events'),
+ {src:'default'},
+ (datas) => { //success
+   calendar.show(JSON.parse(datas));
+ },
+ (...args) => {//error
+   console.error(...args);
+ }
+```
+
+
+
+
