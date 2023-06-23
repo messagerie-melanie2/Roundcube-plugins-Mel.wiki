@@ -38,8 +38,7 @@ window.MEL_ELASTIC_UI.css_rules.addAdvanced('paragraphe_rouge_back_bleu', 'p', '
 
 # `mel_metapage_utils`
 `mel_metapage_utils` est un fichiers js qui contient de nombreuses constantes et de nombreuses fonctions utiles.
-## Les fonctions
-### Les fonctions accessible sans passer par l'objet `mel_metapage`
+## Les fonctions accessible sans passer par l'objet `mel_metapage`
 * `delay(ms)` => Met en pause la fonction pendant x millisecondes, est asynchrone
 * `isAsync(function)`=> Vérifie si une fonction est asynchrone ou non
 * `wait(callback, waitTime = 500)` attend qu'une valeur soit fausse, `waitTime` en ms.
@@ -49,7 +48,7 @@ window.MEL_ELASTIC_UI.css_rules.addAdvanced('paragraphe_rouge_back_bleu', 'p', '
 * `melSetCookie`
 * `getCookie`
 * `removeCookie`
-### Les fonctions importantes
+## Les fonctions importantes
 Ces fonctions nécessitent de passer par `mel_metapage.Functions`
 * `copy(text)` copie un texte dans le presse papier
 * `url(task, action = '', params = null)` récupère une url du bnum
@@ -100,7 +99,7 @@ mel_metapage.Functions.post(
  }
 );
 ```
-### Le stockage
+## Le stockage
 Toutes les fonctions nécessitent de passer par `mel_metapage.Storage`
 * `get(key, _default = null)` récupère une donnée du stockage local
 * `set(key, item)` met une donnée dans le stockage local
@@ -108,7 +107,7 @@ Toutes les fonctions nécessitent de passer par `mel_metapage.Storage`
    
 On peut ajouter un écouteur sur `rcmail` avec la clé `storage.change` pour faire des actions en fonctions des données du stockage.
 
-### Les autres fonctions
+## Les autres fonctions
 Ces fonctions nécessitent de passer par `mel_metapage.Functions`
 * `public_url(path, args = null)` récupère l'url publique ex : `https://mon-rc/public/visio/?_key=YOLOKEY5454545`
 * `remove_accents(string)` supprime les accents d'une chaîne
