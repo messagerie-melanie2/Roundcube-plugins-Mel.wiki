@@ -133,6 +133,20 @@ Format de retour :
     pin:string //Code pin
 }
 ```
+## Le clavardage
+Toutes les fonctions sont asynchrones
+* `ChatHelper.Manager()` récupère le ChatManager. Cette classe permet de gérer ce qu'il y a autours du chat.
+* `ChatHelper.Chat()` récupère la classe de Chat. Elle contient toutes les données lié au tchat et fait le lien avec l'application.  
+ex : 
+```
+const ChatManager = await ChatHelper.Manager();
+let $frame = ChatManager. get_frame();
+if (false === ChatManager.chat().lastRoom.isValide()) $frame.hide();
+else $frame.show();
+
+//Note : (await ChatHelper.Manager()).chat() === (await ChatHelper.Chat())
+```
+
 # Les commandes Bnum
 (en cours...)
 # Les fonctions de roundcube
