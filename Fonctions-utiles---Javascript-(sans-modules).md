@@ -109,7 +109,30 @@ Toutes les fonctions nécessitent de passer par `mel_metapage.Storage`
 On peut ajouter un écouteur sur `rcmail` avec la clé `storage.change` pour faire des actions en fonctions des données du stockage.
 
 ### Les autres fonctions
-(en cours...)
+Ces fonctions nécessitent de passer par `mel_metapage.Functions`
+* `public_url(path, args = null)` récupère l'url publique ex : `https://mon-rc/public/visio/?_key=YOLOKEY5454545`
+* `remove_accents(string)` supprime les accents d'une chaîne
+* `replace_special_char(string, rep = '')` remplace les caractères spéciaux par `rep`
+# Fonctions et classes utiles
+## La visio
+* `window.webconf_helper.go(key = null, wsp = null, ariane = null, show_config_popup = false, locks = null, pass = null)` permet de créer une visio (asynchrone)
+* `window.webconf_helper.go_ex` idem que `window.webconf_helper.go` mais les paramètres sont déstructurés.
+ex : 
+```
+await window.webconf_helper.go_ex({key:my_key, show_config_popup:true});
+```
+* `window.webconf_helper.already()` renvoie vrai si une visio est déjà en cours
+* `window.webconf_helper.notify(key, wsp_uid)` notifie tout les utilisateurs d'un espace de travail qu'une visio a commencé
+* `window.webconf_helper.phone.get(webconf_room_key)` récupère le numéro de téléphone qui permettra de rejoindre la visio (async)
+* `window.webconf_helper.phone.pin(webconf_room_key)` récupère le code pin qui permettra de rejoindre la visio par téléphone (async)
+* `window.webconf_helper.phone.getAll(webconf_room_key)` récupère le numéro de téléphone et le code pin pour rejoindre la visio. (async).   
+Format de retour : 
+```
+{
+    number:string, //numéro de tél
+    pin:string //Code pin
+}
+```
 # Les commandes Bnum
 (en cours...)
 # Les fonctions de roundcube
