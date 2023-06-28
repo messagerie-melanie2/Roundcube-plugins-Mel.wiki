@@ -157,6 +157,9 @@ Les fonctions sont appelés par `rcmail.command`
 * `manage_mailbox_folders` - Pas d'arguments => Ouvre la gestion des dossiers dans la frame des paramètres
 * `mel_metapage_manage_mail_box` - Pas d'arguments => Ouvre la gestion de la bal dans la frame des paramètres
 * `calendar-setting-resource` - Pas d'arguments => Ouvre la gestion des agendas dans les paramètres
+* `mel.search.global` - `event:domElement` => Ouvre la frame de recherche globale avec un mot de recherche
+* `mel.search.global.show` - `event:domElement` => Ouvre la frame de recherche globale 
+* `refreshFrame` - Pas d'arguments => Refresh la frame en cours
 ## Ouverture de modales
 * `open_help` - pas d'arguments => Ouvre la modale de l'aide
 ## Mails
@@ -164,10 +167,18 @@ Les fonctions sont appelés par `rcmail.command`
 * `edit_model` - / => Ouvre la fenêtre d'édition d'un modèle
 * `gestion_labels` - Pas d'arguments => Ouvre la gestion des étiquettes
 * `mail-force-refresh` - Pas d'arguments => Force le refresh des dossiers des mails
+* `new-mail-from` - Pas d'arguments => Ouvre un nouveau mail
+*  `mel-comment-mail` - Pas d'arguments => Ouvre le formulaire pour commenter un mail
 ## Espaces de travails
 * `mel_metapage_change_wsp_picture` - `img:string //source de l'image` => Change visuellement l'affiche de l'avatar d'un espace de travail
 ## Visioconférences
 * `start_webconf` - `{key:string|null, wsp:string|null, ariane:string|null}` => Lance une visioconférence
+## Agenda
+* `event-compose` - Pas d'arguments => Ouvre la fenêtre d’envoi de mail à tout les participants d'un évènement
+* `event-self-invitation` - Pas d'arguments => S'invite à un évènement
+*  `event-self-copy` - Pas d'arguments => Duplique un évènement, sans les participants
+## Clavardage
+* `toggleChat` - Pas d'arguments => Affiche ou ferme la popup de chat
 # Les fonctions de roundcube
 (en cours...)
 # Les commandes Roundcube
