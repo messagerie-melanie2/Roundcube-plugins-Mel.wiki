@@ -147,7 +147,27 @@ else $frame.show();
 ```
 
 # Les commandes Bnum
-(en cours...)
+Les fonctions sont appelés par `rcmail.command`
+## Thèmes
+* `switch_theme` - Pas d'arguments => switch entre le thème clair et le thème sombre
+## Frames
+* `open_suggestion` - Pas d'arguments => Ouvre la frame des paramètres sur le module de suggestion
+* `custom_taskbar` - Pas d'arguments => Ouvre la frame des paramètres sur ceux lié à la barre de navigation principale
+* `change_page` - `{task:string, action:string, params:{}}` => Ouvre la frame voulue
+* `manage_mailbox_folders` - Pas d'arguments => Ouvre la gestion des dossiers dans la frame des paramètres
+* `mel_metapage_manage_mail_box` - Pas d'arguments => Ouvre la gestion de la bal dans la frame des paramètres
+* `calendar-setting-resource` - Pas d'arguments => Ouvre la gestion des agendas dans les paramètres
+## Ouverture de modales
+* `open_help` - pas d'arguments => Ouvre la modale de l'aide
+## Mails
+* `use_as_new` - / => Ouvre un message comme un nouveau mail
+* `edit_model` - / => Ouvre la fenêtre d'édition d'un modèle
+* `gestion_labels` - Pas d'arguments => Ouvre la gestion des étiquettes
+* `mail-force-refresh` - Pas d'arguments => Force le refresh des dossiers des mails
+## Espaces de travails
+* `mel_metapage_change_wsp_picture` - `img:string //source de l'image` => Change visuellement l'affiche de l'avatar d'un espace de travail
+## Visioconférences
+* `start_webconf` - `{key:string|null, wsp:string|null, ariane:string|null}` => Lance une visioconférence
 # Les fonctions de roundcube
 (en cours...)
 # Les commandes Roundcube
