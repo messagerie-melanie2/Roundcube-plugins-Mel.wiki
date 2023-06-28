@@ -179,8 +179,4 @@ Les fonctions sont appelés par `rcmail.command`
 *  `event-self-copy` - Pas d'arguments => Duplique un évènement, sans les participants
 ## Clavardage
 * `toggleChat` - Pas d'arguments => Affiche ou ferme la popup de chat
-# Les fonctions de roundcube
-(en cours...)
-# Les commandes Roundcube
-(en cours...)
 
