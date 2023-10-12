@@ -69,11 +69,17 @@ Sauvegarde l'adresse email de récupération et envoie le mail de validation
 * Type : post
 * Données de retour : {set:*, sent:bool}
 ## settings_da_set_token_otp
-`await BnumConnector.connect(BnumConnector.connectors.settings_da_set_token_otp, {})`  
-En cours...........   
+`await BnumConnector.connect(BnumConnector.connectors.settings_da_set_token_otp, {params:{_token:string}})`  
+* Paramètres demandés : 
+    * _token => Token qui provient de l'adresse email
+* Type : post
+* Données de retour : 
+    * -1 => Le token a éxpiré
+    * 0 => Le token n'est pas bon
+    * 1 => Token bon, pas expiré et adresse de récupération validée et sauvegardée
 ## settings_da_send_otp_token
 `await BnumConnector.connect(BnumConnector.connectors.settings_da_send_otp_token, {})`  
-Récupère si l'adresse email a été validée ou non
+Envoi l'adresse email de récupération
 * Paramètres demandés : /   
 * Type : post
 * Données de retour : boolean
