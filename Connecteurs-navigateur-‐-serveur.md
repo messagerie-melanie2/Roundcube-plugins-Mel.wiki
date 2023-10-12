@@ -48,19 +48,20 @@ Vérifie si les données proviennent d'un connecteur pas encore implémenté.
 `BnumConnector.connectors`
 La liste des connecteurs. A utiliser pour `connect` ou `force_connect`.
 # Connecteurs
-## settings_da_get_email_recup
+## Double authentification
+### settings_da_get_email_recup
 `await BnumConnector.connect(BnumConnector.connectors.settings_da_get_email_recup, {})`  
 Récupère l'email de récupération de la double authentification.   
 * Paramètres demandés : /   
 * Type : get
 * Données de retour : string
-## settings_da_get_email_valid
+### settings_da_get_email_valid
 `await BnumConnector.connect(BnumConnector.connectors.settings_da_get_email_valid, {})`  
 Récupère si l'adresse email a été validée ou non
 * Paramètres demandés : /   
 * Type : get
 * Données de retour : boolean
-## settings_da_set_email_recup
+### settings_da_set_email_recup
 `await BnumConnector.connect(BnumConnector.connectors.settings_da_set_email_recup, {params:{_val:string, _send_mail:boolean})`  
 Sauvegarde l'adresse email de récupération et envoie le mail de validation    
 * Paramètres demandés : 
@@ -68,7 +69,7 @@ Sauvegarde l'adresse email de récupération et envoie le mail de validation
     * _send_mail => Envoie l'email avec le code de vérification, `true` par défaut
 * Type : post
 * Données de retour : {set:*, sent:bool}
-## settings_da_set_token_otp
+### settings_da_set_token_otp
 `await BnumConnector.connect(BnumConnector.connectors.settings_da_set_token_otp, {params:{_token:string}})`  
 * Paramètres demandés : 
     * _token => Token qui provient de l'adresse email
@@ -77,7 +78,7 @@ Sauvegarde l'adresse email de récupération et envoie le mail de validation
     * -1 => Le token a éxpiré
     * 0 => Le token n'est pas bon
     * 1 => Token bon, pas expiré et adresse de récupération validée et sauvegardée
-## settings_da_send_otp_token
+### settings_da_send_otp_token
 `await BnumConnector.connect(BnumConnector.connectors.settings_da_send_otp_token, {})`  
 Envoi l'adresse email de récupération
 * Paramètres demandés : /   
