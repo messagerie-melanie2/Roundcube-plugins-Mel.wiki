@@ -3,7 +3,7 @@ Les connecteurs se trouvent dans le fichier [connectors.js](https://github.com/m
 # Utiliser un connecteur
 ## Dans un module
 ```
-import {BnumConnector] from "...path"
+import {BnumConnector} from "...path"
 const data = await BnumConnector.connect(BnumConnector.connectors.defined_connector, {})
 
 if (BnumConnector.is_on_progress(data)) throw new Error('Le connecteur n\'est pas encore implémenté !', 1);
