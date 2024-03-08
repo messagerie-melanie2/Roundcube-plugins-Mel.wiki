@@ -1,3 +1,5 @@
+Voici les fonctions utiles, si vous voulez avoir une documentation plus complète, c'est [ici](https://messagerie-melanie2.github.io/Bnum/Documentation/#la-synchronisation-caldavcarddav-bas%C3%A9e-sur-sabredav) !
+
 # La skin `mel_elastic`
 
 On peut accéder à la classe via `window.MEL_ELASTIC_UI`.
